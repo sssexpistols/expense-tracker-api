@@ -3,7 +3,7 @@
 > **API REST para registro y análisis de gastos personales. CRUD completo con filtros, estadísticas automáticas e importación desde CSV.**
 
 Parte del ecosistema de finanzas personales:
-[Savings Goal Tracker CLI](../proyecto1_task_manager) · [Expense Analyzer](../proyecto2_automatizacion) · [Expense Tracker API](.)
+[Savings Goal Tracker CLI](https://github.com/sssexpistols/savings-goal-tracker) · [Expense Analyzer](https://github.com/sssexpistols/expense-analyzer) · [Expense Tracker API](.)
 
 ---
 
